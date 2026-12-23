@@ -1,0 +1,946 @@
+split,class,video_id,safe_name,img_w,img_h,rel_w,rel_h,rel_area,aspect_ratio
+test,Electric_guitar,2-CIhASA20c,v000_f000,1920,632,0.99663,0.945047,0.94186219161,3.2037948470930653
+test,Electric_guitar,2-CIhASA20c,v000_f001,1920,632,0.997348,0.932864,0.930390044672,3.247973954063555
+test,Electric_guitar,2-CIhASA20c,v000_f002,1920,632,0.997432,0.948228,0.945792950496,3.1956166286557264
+test,Electric_guitar,2-CIhASA20c,v000_f003,1920,632,0.994453,0.965142,0.9597883573260001,3.130236833517434
+test,Electric_guitar,2-CIhASA20c,v000_f004,1920,632,0.99013,0.963718,0.9542061033399999,3.1212345036802485
+test,Electric_guitar,2-CIhASA20c,v000_f005,1920,632,0.986339,0.913291,0.9008145316489999,3.280961830777272
+test,Electric_guitar,2-CIhASA20c,v000_f006,1920,632,0.987802,0.953829,0.942194193858,3.1461797327974197
+test,Electric_guitar,2-CIhASA20c,v000_f007,1920,632,0.987656,0.961978,0.950103343568,3.119067093063077
+test,Electric_guitar,2-CIhASA20c,v000_f008,1920,632,0.99099,0.944146,0.93563924454,3.1887044288124606
+test,Electric_guitar,2-CIhASA20c,v000_f009,1920,632,0.992479,0.936361,0.929318628919,3.2200466229898157
+test,Electric_guitar,2-CIhASA20c,v000_f010,1920,632,0.981573,0.904636,0.887966272428,3.296346733990945
+test,Electric_guitar,2-CIhASA20c,v000_f011,1920,632,0.996995,0.941123,0.938294925385,3.2183312591661797
+test,Electric_guitar,2-CIhASA20c,v000_f012,1920,632,0.991849,0.939699,0.9320395134509999,3.206571627615581
+test,Electric_guitar,2-CIhASA20c,v000_f013,1920,632,0.990937,0.915285,0.906989772045,3.289075554594844
+test,Electric_guitar,2-CIhASA20c,v000_f014,1920,632,0.998172,0.925396,0.923704376112,3.2768903970006185
+test,Electric_guitar,2-CIhASA20c,v000_f015,1920,632,0.997364,0.920839,0.918411668396,3.2904411979493497
+test,Electric_guitar,2-CIhASA20c,v000_f016,1920,632,0.982141,0.899921,0.883849310861,3.3155349121432733
+test,Electric_guitar,2-CIhASA20c,v000_f017,1920,632,0.98575,0.919351,0.90625024825,3.2573886843042508
+test,Electric_guitar,2-CIhASA20c,v000_f018,1920,632,0.99201,0.887215,0.8801261521499999,3.3968105429042392
+test,Electric_guitar,2-CIhASA20c,v000_f019,1920,632,0.966646,0.897943,0.867993009178,3.270414799101242
+train,Electric_guitar,2IOvLaOdYro,v001_f000,1920,632,0.919021,0.959478,0.8817804310380001,2.9098765491710794
+train,Electric_guitar,2IOvLaOdYro,v001_f001,1920,632,0.918068,0.954937,0.876697101716,2.920682036377428
+train,Electric_guitar,2IOvLaOdYro,v001_f002,1920,632,0.912109,0.959161,0.874859380549,2.888945704248725
+train,Electric_guitar,2IOvLaOdYro,v001_f003,1920,632,0.898667,0.957532,0.8605024098440001,2.851212904567898
+train,Electric_guitar,2IOvLaOdYro,v001_f004,1920,632,0.892026,0.955886,0.852675165036,2.835016314773196
+train,Electric_guitar,2IOvLaOdYro,v001_f005,1920,632,0.91212,0.967041,0.88205743692,2.8654394884543986
+train,Electric_guitar,2IOvLaOdYro,v001_f006,1920,632,0.899177,0.956566,0.860122146182,2.8557119550823638
+train,Electric_guitar,2IOvLaOdYro,v001_f007,1920,632,0.908177,0.963972,0.8754571990440001,2.8621357613885205
+train,Electric_guitar,2IOvLaOdYro,v001_f008,1920,632,0.899667,0.967532,0.8704566118439999,2.8248839000883206
+train,Electric_guitar,2IOvLaOdYro,v001_f009,1920,632,0.906208,0.965728,0.8751504394240001,2.850737435411748
+train,Electric_guitar,2IOvLaOdYro,v001_f010,1920,632,0.904349,0.95788,0.86625782012,2.8681978609936607
+train,Electric_guitar,2IOvLaOdYro,v001_f011,1920,632,0.897187,0.953544,0.8555072807279999,2.8584222567653543
+train,Electric_guitar,2IOvLaOdYro,v001_f012,1920,632,0.871865,0.961693,0.838466467445,2.754209292849542
+train,Electric_guitar,2IOvLaOdYro,v001_f013,1920,632,0.914167,0.970047,0.886784955849,2.8629707658821126
+train,Electric_guitar,2IOvLaOdYro,v001_f014,1920,632,0.871995,0.965127,0.841585918365,2.744818800196467
+train,Electric_guitar,2IOvLaOdYro,v001_f015,1920,632,0.878349,0.972263,0.853986233787,2.744526969880018
+train,Electric_guitar,2IOvLaOdYro,v001_f016,1920,632,0.883365,0.960997,0.8489111149049999,2.79255867222178
+train,Electric_guitar,2IOvLaOdYro,v001_f017,1920,632,0.911146,0.955174,0.870302969404,2.8979416116986627
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f000,640,202,0.998859,0.997772,0.996633542148,3.171768482356909
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f001,640,192,0.998859,1.0,0.998859,3.32953
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f002,640,193,0.998859,0.987927,0.986799775293,3.3527563769618585
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f003,640,193,0.998859,0.980984,0.979864697256,3.3764858032575433
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f004,640,194,0.998859,0.969072,0.9679662888480001,3.40037164261645
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f005,640,192,0.998859,0.97224,0.9711306741600001,3.4245968073726654
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f006,640,184,0.998859,1.0,0.998859,3.4742921739130437
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f007,640,190,0.998859,1.0,0.998859,3.3645776842105266
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f008,640,207,0.998859,1.0,0.998859,3.0882597101449276
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f009,640,203,0.998859,1.0,0.998859,3.149112118226601
+train,Acoustic_guitar,ALLEGRO IN A MINOR - Mauro Giuliani - Includes Sheet Music⧸TAB - Classical Guitar [UwnvzbOc4FY],v002_f010,640,206,0.998859,1.0,0.998859,3.1032512621359225
+train,Acoustic_guitar,Always Remember Us This Way - Lady Gaga (2018) - Easy Guitar Chords Tutorial with Lyrics [YlW5hdNjhOg],v003_f000,640,106,0.998859,1.0,0.998859,6.03084679245283
+train,Acoustic_guitar,Always Remember Us This Way - Lady Gaga (2018) - Easy Guitar Chords Tutorial with Lyrics [YlW5hdNjhOg],v003_f001,640,108,0.998859,0.981481,0.9803611301790001,6.030849750982897
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f000,640,265,0.977984,0.862189,0.8432070469759999,2.7394499612515464
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f001,640,265,0.97625,0.862189,0.84171201125,2.7345928202013754
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f002,640,264,0.980781,0.87231,0.85554507411,2.725694889535726
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f003,640,265,0.97625,0.891019,0.86985729875,2.6461117541338663
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f004,640,265,0.976422,0.893698,0.872626388556,2.6386444249433465
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f005,640,266,0.976531,0.893797,0.872820478207,2.628726960010709
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f006,640,266,0.976594,0.895038,0.8740887405719999,2.625251497281747
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f007,640,266,0.976703,0.897481,0.876572385143,2.618397609824785
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f008,640,266,0.976766,0.898684,0.8778039759440001,2.615061227539965
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f009,640,266,0.976812,0.899925,0.8790575391,2.611578032505215
+train,Bass_guitar,Amy Winehouse - Back to Black (Bass Cover) Tabs [vkzEnL7pUJs].f399,v004_f010,640,266,0.976875,0.901128,0.8802894150000001,2.608259803101917
+train,Bass_guitar,Awcv9uwvnes,v005_f000,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f001,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f002,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f003,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f004,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f005,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f006,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f007,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f008,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f009,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f010,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f011,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f012,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f013,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f014,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f015,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f016,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f017,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Bass_guitar,Awcv9uwvnes,v005_f018,1280,296,0.999594,0.996148,0.995743563912,4.339283568956268
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f000,640,236,0.996453,0.776016,0.7732634712480001,3.4822032325735726
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f001,640,236,0.998219,0.830805,0.8293253362949999,3.258327256421406
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f002,640,240,1.0,0.8875,0.8875,3.004694835680751
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f003,640,238,1.0,0.813445,0.813445,3.3057866607479314
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f004,640,236,1.0,0.816525,0.816525,3.321226425130475
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f005,640,238,1.0,0.822689,0.822689,3.2686417713766693
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f006,640,237,1.0,0.779324,0.779324,3.4650824829317073
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f007,640,237,1.0,0.780254,0.780254,3.460952383362687
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f008,640,238,1.0,0.781092,0.781092,3.442713061012148
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f009,640,237,1.0,0.782152,0.782152,3.4525539037530684
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f010,640,238,1.0,0.784957,0.784957,3.4257617044654682
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f011,640,236,1.0,0.78411,0.78411,3.4585254706350654
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f012,640,238,1.0,0.786848,0.786848,3.417528709804309
+train,Electric_guitar,Black Sabbath - Children of the Grave - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v006_f013,640,240,1.0,0.789583,0.789583,3.3773101329013753
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f000,528,159,0.887708,0.880943,0.782020148644,3.3462556922546485
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f001,551,153,0.850672,0.914248,0.777725174656,3.350875462174906
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f002,543,158,0.863204,0.910759,0.786170811836,3.257262168634115
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f003,640,162,0.732359,0.88179,0.64578684261,3.281132836000397
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f004,587,162,0.811601,0.865864,0.702736088264,3.3963776693810894
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f005,547,163,0.862102,0.860552,0.741883600304,3.3618726362368525
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f006,536,162,0.879813,0.859938,0.7565846315939999,3.3851117431980238
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f007,640,157,0.736828,0.923567,0.680510025476,3.2522059186764656
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f008,551,161,0.855844,0.900621,0.770791079124,3.252207626151345
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f009,532,160,0.886429,0.900813,0.7985067667769999,3.2719070717229886
+train,Electric_guitar,Creep - Radiohead Cover.f401,v007_f010,567,308,0.999824,0.816688,0.816544262912,2.253718789683565
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f000,640,215,0.998859,0.939535,0.938462990565,3.1647013905072536
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f001,640,209,0.998859,0.937798,0.936727972482,3.2615840358434682
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f002,640,213,0.998859,0.938967,0.9378956386530001,3.1963492634706436
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f003,640,208,0.998859,0.9375,0.9364303125000001,3.278306461538462
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f004,640,224,0.998859,0.918839,0.917790604701,3.105966178125719
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f005,640,230,0.998859,0.911522,0.9104819533980001,3.049222881214534
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f006,640,230,0.998859,0.919826,0.9187764785340001,3.021695124002186
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f007,640,226,0.998859,0.940133,0.939060308247,3.0087522261607327
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f008,640,230,0.998859,0.936478,0.9354094786020001,2.9679647990987883
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f009,640,233,0.998859,0.932618,0.931553882862,2.9418765653532417
+train,Acoustic_guitar,Creep - Radiohead ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics - Guitar Lessons [ojBRvkCLIPs],v008_f010,640,233,0.998859,0.984549,0.9834256295910001,2.7867044084414383
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f000,640,280,1.0,1.0,1.0,2.2857142857142856
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f001,640,282,1.0,0.992908,0.992908,2.2857138285715197
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f002,640,280,1.0,1.0,1.0,2.2857142857142856
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f003,640,273,1.0,1.0,1.0,2.3443223443223444
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f004,640,275,1.0,1.0,1.0,2.327272727272727
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f005,640,277,1.0,1.0,1.0,2.3104693140794224
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f006,640,276,1.0,1.0,1.0,2.318840579710145
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f007,640,275,1.0,1.0,1.0,2.327272727272727
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f008,640,276,1.0,1.0,1.0,2.318840579710145
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f009,640,274,1.0,1.0,1.0,2.335766423357664
+test,Bass_guitar,Dean Town ｜ Vulfpeck ｜ Bass Lesson With TABs ｜ Slow BPM Playthrough_trimmed,v009_f010,640,278,1.0,1.0,1.0,2.302158273381295
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f000,640,360,0.727344,0.898556,0.653559315264,1.4390377450042067
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f001,640,360,0.736906,0.896222,0.660431369132,1.4617529039803878
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f002,640,360,0.746453,0.893889,0.667246125717,1.4845551914785342
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f003,640,360,0.756031,0.891556,0.674043974236,1.5075386303396658
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f004,640,360,0.761672,0.902972,0.687768489184,1.4995853199828515
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f005,640,360,0.7645,0.908694,0.6946965629999999,1.4956752340293993
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f006,640,360,0.765906,0.911556,0.698166209736,1.4937213584976312
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f007,640,360,0.767328,0.914416,0.7016570004480001,1.4918140831598166
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f008,640,360,0.770156,0.920111,0.708629007316,1.4880446187712375
+val,Bass_guitar,"Earth, Wind & Fire - Boogie Wonderland (Bass Cover) (Play Along Tabs In Video) [UOogeM0Jfus].f398",v010_f009,640,360,0.771563,0.922972,0.712131045236,1.4861421100050223
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f000,640,360,0.907188,1.0,0.907188,1.6127786666666668
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f001,640,360,0.886922,0.998833,0.8858869620259999,1.5785924395992346
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f002,640,360,0.916562,1.0,0.916562,1.6294435555555558
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f003,640,360,0.905438,1.0,0.905438,1.6096675555555555
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f004,640,360,0.907656,1.0,0.907656,1.6136106666666667
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f005,640,360,0.932203,0.992139,0.924874952217,1.6703806399887293
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f006,640,360,0.906875,1.0,0.906875,1.6122222222222222
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f007,640,360,0.912703,1.0,0.912703,1.6225831111111113
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f008,640,360,0.923156,0.996361,0.919796635316,1.6471602383295032
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f009,640,360,0.915562,1.0,0.915562,1.6276657777777777
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f010,640,360,0.918125,0.9985,0.9167478125,1.634674233572581
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f011,640,360,0.913,1.0,0.913,1.6231111111111112
+train,Acoustic_guitar,Ed Sheeran - Shape of You - Fingerstyle Guitar Cover by James Bartholomew.f401,v011_f012,640,360,0.944375,0.489361,0.462140294375,3.430777869280324
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f000,640,207,0.998859,1.0,0.998859,3.0882597101449276
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f001,640,194,0.998859,0.940206,0.9391332249540001,3.5047691127833773
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f002,640,192,0.998859,0.927604,0.926545603836,3.589387281641735
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f003,640,210,0.998859,0.92381,0.9227559327900001,3.295203249895232
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f004,640,187,0.998859,0.929412,0.9283515409080001,3.678191013576498
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f005,640,196,0.998859,0.931122,0.9300595897980001,3.5028496890453296
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f006,640,187,0.998859,0.921925,0.9208730835750001,3.7080617906122084
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f007,640,209,0.998859,0.935407,0.9343397006130001,3.269920992301675
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f008,640,212,0.998859,1.0,0.998859,3.015423396226415
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f009,640,206,0.998859,0.93301,0.9319454355900001,3.326064310281693
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f010,640,209,0.998859,0.934928,0.933861247152,3.271596300085069
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f011,640,197,0.998859,0.922335,0.921282615765,3.5182706526766827
+train,Acoustic_guitar,Fake Plastic Trees - Radiohead (cover).f399,v012_f012,640,236,0.995469,0.822034,0.8183093639460001,3.284021037028326
+train,Electric_guitar,FceQKeAlpis,v013_f000,1720,624,0.986453,0.994054,0.980587550462,2.7353334594163563
+train,Electric_guitar,FceQKeAlpis,v013_f001,1720,624,0.998314,0.947772,0.946174056408,2.90340181891631
+train,Electric_guitar,FceQKeAlpis,v013_f002,1720,624,0.982174,0.998397,0.980599575078,2.7116212159887167
+train,Electric_guitar,FceQKeAlpis,v013_f003,1720,624,0.983622,0.999022,0.9826600176839999,2.7139199829741183
+train,Electric_guitar,FceQKeAlpis,v013_f004,1720,624,0.967721,0.996827,0.9646504212670001,2.6759268054974337
+train,Electric_guitar,FceQKeAlpis,v013_f005,1720,624,0.969552,0.997051,0.966692791152,2.680387539777882
+train,Electric_guitar,FceQKeAlpis,v013_f006,1720,624,0.978738,0.996587,0.975397567206,2.7070425979251804
+train,Electric_guitar,FceQKeAlpis,v013_f007,1720,624,0.97411,0.992772,0.9670691329200001,2.7045956119550056
+train,Electric_guitar,FceQKeAlpis,v013_f008,1720,624,0.963378,0.988189,0.9519995424419999,2.687203561262066
+train,Electric_guitar,FceQKeAlpis,v013_f009,1720,624,0.972593,0.996667,0.969351347531,2.689830525654828
+train,Electric_guitar,FceQKeAlpis,v013_f010,1720,624,0.954244,0.995721,0.950160789924,2.6415913179675323
+train,Electric_guitar,FceQKeAlpis,v013_f011,1720,624,0.942244,0.992788,0.935448536272,2.6160781814859018
+train,Electric_guitar,FceQKeAlpis,v013_f012,1720,624,0.969628,0.988894,0.9588593114320001,2.702708848574836
+train,Electric_guitar,FceQKeAlpis,v013_f013,1720,624,0.967797,0.996538,0.9644464867860001,2.6769130499018368
+train,Electric_guitar,FceQKeAlpis,v013_f014,1720,624,0.959866,0.992003,0.952189951598,2.667113392983174
+train,Electric_guitar,FceQKeAlpis,v013_f015,1720,624,0.970849,0.993093,0.964143345957,2.694670228292457
+train,Electric_guitar,FceQKeAlpis,v013_f016,1720,624,0.975663,0.997564,0.973286284932,2.6958946994879525
+train,Electric_guitar,FceQKeAlpis,v013_f017,1720,624,0.970047,0.994808,0.9650105159760001,2.687802570948364
+train,Electric_guitar,FceQKeAlpis,v013_f018,1720,624,0.97939,0.974423,0.95434014197,2.770460714726193
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f000,640,232,0.990625,0.987068,0.9778142375,2.768561660077781
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f001,640,234,0.990625,0.978632,0.9694573249999999,2.768560306020761
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f002,640,233,0.990625,0.982832,0.9736179500000001,2.76856069289406
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f003,640,231,0.990625,0.991342,0.9820481687499999,2.7685589277855116
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f004,640,234,0.98125,0.978632,0.9602826499999999,2.7423594198439085
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f005,640,235,0.981703,0.972638,0.9548416425139999,2.748786421730977
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f006,640,232,0.982141,0.983362,0.965800138042,2.755195424226908
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f007,640,230,0.983031,0.988217,0.971447945727,2.7680060236725867
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f008,640,227,0.983484,0.999383,0.982877190372,2.7745302111314576
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f009,640,227,0.983922,0.997489,0.9814513718579999,2.7810363982550492
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f010,640,226,0.984375,1.0,0.984375,2.7876106194690267
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f011,640,233,0.984375,0.982832,0.96747525,2.7510934330019836
+train,Bass_guitar,Guns N' Roses - Don't Cry -  Standard Tuning Bass Cover ｜ Tabs & Sheet Music_trimmed,v014_f012,640,232,0.984375,1.0,0.984375,2.7155172413793105
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f000,640,216,1.0,0.967593,0.967593,3.0621996675905705
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f001,640,217,1.0,0.953917,0.953917,3.0917876039114187
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f002,640,215,1.0,1.0,1.0,2.9767441860465116
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f003,640,216,1.0,0.99537,0.99537,2.9767452936726673
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f004,640,216,1.0,0.99537,0.99537,2.9767452936726673
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f005,640,215,1.0,0.972093,0.972093,3.062201030196197
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f006,640,217,1.0,0.935484,0.935484,3.152708924749508
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f007,640,216,1.0,0.967593,0.967593,3.0621996675905705
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f008,640,215,1.0,1.0,1.0,2.9767441860465116
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f009,640,215,0.9875,1.0,0.9875,2.9395348837209303
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f010,640,215,0.975,1.0,0.975,2.902325581395349
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f011,640,215,0.982812,1.0,0.982812,2.9255799069767443
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f012,640,216,0.986719,0.99537,0.98215049103,2.9372111394274008
+train,Bass_guitar,Guns N' Roses - Don't Cry ⧸ bass cover ⧸ playalong with TAB_trimmed,v015_f013,640,215,0.990625,1.0,0.990625,2.9488372093023254
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f000,640,178,0.995469,1.0,0.995469,3.579214382022472
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f001,640,177,0.995469,1.0,0.995469,3.59943593220339
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f002,640,173,0.995469,1.0,0.995469,3.682659884393064
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f003,640,176,0.995469,1.0,0.995469,3.619887272727273
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f004,640,176,0.995469,1.0,0.995469,3.619887272727273
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f005,640,176,0.995469,1.0,0.995469,3.619887272727273
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f006,640,177,0.995469,1.0,0.995469,3.59943593220339
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f007,640,174,0.995469,1.0,0.995469,3.6614951724137934
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f008,640,177,0.995469,1.0,0.995469,3.59943593220339
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f009,640,176,0.995469,1.0,0.995469,3.619887272727273
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f010,640,174,0.995469,1.0,0.995469,3.6614951724137934
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f011,640,178,0.995469,1.0,0.995469,3.579214382022472
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f012,640,179,0.995469,0.994413,0.989907314697,3.57921584990313
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f013,640,176,0.995469,1.0,0.995469,3.619887272727273
+val,Acoustic_guitar,I Dont Want To Talk About It - Rod Stewart ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [dhE7FwXj_iA],v016_f014,640,175,0.995469,1.0,0.995469,3.6405723428571433
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f000,640,190,0.596406,0.859474,0.512595450444,2.337413960533756
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f001,640,171,0.61575,0.922632,0.568110654,2.497812132582408
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f002,640,168,0.61575,0.597024,0.367617528,3.9290117075934736
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f003,640,181,0.61575,0.594475,0.36604798125,3.662454382540517
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f004,640,169,0.615734,0.689941,0.424820131694,3.379671200596356
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f005,640,179,0.61575,0.651397,0.40109770275,3.379758036665898
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f006,640,152,0.615734,0.767105,0.47233263007000004,3.3796732005739964
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f007,640,156,0.61575,0.721923,0.44452408725,3.499201225274505
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f008,640,165,0.61575,0.658364,0.40538763299999997,3.627725143482385
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f009,640,152,0.615734,0.688421,0.42388421601399995,3.7659574744615805
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f010,640,150,0.61575,0.671,0.41316825,3.915350223546945
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f011,640,156,0.61575,0.746154,0.45944432550000003,3.385566312254369
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f012,640,170,0.61575,0.611765,0.37669429875,3.7892289474860834
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f013,640,147,0.61575,0.82585,0.5085171375,3.24612983778
+train,Bass_guitar,Incredible Bass Solo (Wojtek Pilichowski) [UeAECmaJ7Ms],v017_f014,640,150,0.59025,0.809333,0.47770880325000004,3.111698151440755
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f000,640,360,0.649063,1.0,0.649063,1.1538897777777777
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f001,640,360,0.596609,1.0,0.596609,1.0606382222222221
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f002,640,360,0.594797,1.0,0.594797,1.0574168888888889
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f003,640,360,0.586438,1.0,0.586438,1.0425564444444446
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f004,640,360,0.584875,1.0,0.584875,1.039777777777778
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f005,640,360,0.586375,1.0,0.586375,1.0424444444444443
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f006,640,360,0.280469,0.566667,0.15893252682300002,0.8799022275084937
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f007,640,360,0.280219,0.532361,0.14917766705899999,0.9357693578438524
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f008,640,360,0.280219,0.536389,0.150306389191,0.928742220871627
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f009,640,360,0.280234,0.540472,0.15145863044799998,0.9217753700058057
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f010,640,360,0.280234,0.5445,0.15258741299999998,0.9149564330170392
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f011,640,360,0.280234,0.5445,0.15258741299999998,0.9149564330170392
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f012,640,360,0.280219,0.5445,0.1525792455,0.91490745842261
+val,Acoustic_guitar,"J.S. Bach, Cello Suite No 1 - Julia Lange, Classical Guitar [R7WMnJoauL8]",v018_f013,640,360,0.280219,0.5445,0.1525792455,0.91490745842261
+test,Electric_guitar,KRLwz7kiUy0,v019_f000,1920,616,0.998156,0.978701,0.9768962753560001,3.178841734519107
+test,Electric_guitar,KRLwz7kiUy0,v019_f001,1920,616,0.998292,0.979286,0.977613379512,3.1773756395164234
+test,Electric_guitar,KRLwz7kiUy0,v019_f002,1920,616,0.998536,0.983344,0.981904384384,3.1650368538375178
+test,Electric_guitar,KRLwz7kiUy0,v019_f003,1920,616,0.998734,0.99625,0.9949887475,3.124654597598136
+test,Electric_guitar,KRLwz7kiUy0,v019_f004,1920,616,0.998495,0.996623,0.995123082385,3.1227376929814064
+test,Electric_guitar,KRLwz7kiUy0,v019_f005,1920,616,0.998401,0.99875,0.99715299875,3.1157939632332625
+test,Electric_guitar,KRLwz7kiUy0,v019_f006,1920,616,0.998156,0.991169,0.989341284364,3.1388548112537666
+test,Electric_guitar,KRLwz7kiUy0,v019_f007,1920,616,0.999156,0.983815,0.9829846601400001,3.1654858561136674
+test,Electric_guitar,KRLwz7kiUy0,v019_f008,1920,616,0.999089,0.989318,0.988416731302,3.1476670154223783
+test,Electric_guitar,KRLwz7kiUy0,v019_f009,1920,616,0.99838,0.977938,0.97635374044,3.1820358409569587
+test,Electric_guitar,KRLwz7kiUy0,v019_f010,1920,616,0.997911,0.974497,0.9724612757669999,3.191771701761984
+test,Electric_guitar,KRLwz7kiUy0,v019_f011,1920,616,0.997484,0.977305,0.97484610062,3.181239264058855
+test,Electric_guitar,KRLwz7kiUy0,v019_f012,1920,616,0.998208,0.986558,0.984790088064,3.1536895573678
+test,Electric_guitar,KRLwz7kiUy0,v019_f013,1920,616,0.998479,0.99164,0.99013171556,3.1383791876712697
+test,Electric_guitar,KRLwz7kiUy0,v019_f014,1920,616,0.99814,0.984643,0.98281156402,3.159607811446092
+test,Electric_guitar,KRLwz7kiUy0,v019_f015,1920,616,0.998667,0.990714,0.989393378238,3.1419040325344265
+test,Electric_guitar,KRLwz7kiUy0,v019_f016,1920,616,0.998916,0.992922,0.991845672552,3.1356988923444296
+test,Electric_guitar,KRLwz7kiUy0,v019_f017,1920,616,0.998177,0.984448,0.982653351296,3.1603508148333264
+test,Electric_guitar,KRLwz7kiUy0,v019_f018,1920,616,0.998396,0.982192,0.9806165640319999,3.1683048083914715
+test,Electric_guitar,KRLwz7kiUy0,v019_f019,1920,616,0.997875,0.978166,0.9760873972499999,3.1796849821602264
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f000,640,338,0.688359,0.582485,0.4009587921150001,2.237657032893094
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f001,640,338,0.678672,0.582811,0.395537506992,2.2049333459458107
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f002,640,338,0.664219,0.57429,0.38145432950999997,2.189995962083771
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f003,640,338,0.758312,0.547012,0.414805763744,2.624909584104404
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f004,640,338,0.668203,0.544497,0.363834528891,2.3236793769371404
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f005,640,338,0.675203,0.549083,0.370742488849,2.328410982627334
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f006,640,338,0.658859,0.565414,0.37252810262599995,2.206425148013762
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f007,640,338,0.690484,0.547485,0.37802963274,2.3880568882139
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f008,640,338,0.983563,0.961036,0.945239451268,1.9378751791305295
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f009,640,338,0.965047,0.961893,0.928271953971,1.899699788847702
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f010,640,338,0.929953,0.960385,0.8931129119050001,1.8334915179634104
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f011,640,338,0.951141,0.95997,0.91306682577,1.8760763788661297
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f012,640,338,0.945922,0.958462,0.906630291964,1.8687177073713965
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f013,640,338,0.950234,0.959467,0.911718165278,1.8752699623545304
+train,Acoustic_guitar,Lewis Capaldi - Someone You Loved ｜ Fingerstyle Guitar Cover.f401,v020_f014,640,338,0.935844,0.948609,0.8877500409960001,1.8680112751326496
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f000,640,360,0.620281,0.771,0.478236651,1.4302487390113847
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f001,640,360,0.617109,0.769806,0.475054210854,1.4251417456692554
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f002,640,360,0.610734,0.767389,0.468670553526,1.414861736789729
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f003,640,360,0.607563,0.766194,0.465511125222,1.409710856519367
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f004,640,360,0.604375,0.765,0.462346875,1.404502541757444
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f005,640,360,0.604375,0.765,0.462346875,1.404502541757444
+train,Acoustic_guitar,Ludwig Van Beethoven's ＂Moonlight Sonata＂ performed by Eric Henderson on a 1969 Manuel Contreras [WZh1Cp5kONM],v021_f006,640,360,0.604375,0.765,0.462346875,1.404502541757444
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f000,640,338,0.967031,0.895059,0.865549799829,2.0457473925010703
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f001,640,338,0.968594,0.911716,0.8830826473039999,2.011617808628821
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f002,640,338,0.965938,0.929556,0.897893463528,1.9676006927885985
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f003,640,338,0.964687,0.915976,0.883630139512,1.9941857343307565
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f004,640,172,0.763281,0.915698,0.698934885138,3.101585182928443
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f005,640,182,0.764922,0.927747,0.709654090734,2.8993201857786706
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f006,640,176,0.764922,0.916761,0.701250657642,3.0340890869643724
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f007,640,169,0.764922,0.919231,0.703140014982,3.1512710466715745
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f008,640,167,0.764922,0.927246,0.709270864812,3.161445403690519
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f009,640,167,0.764922,0.927246,0.709270864812,3.161445403690519
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f010,640,174,0.764922,0.927299,0.709311405678,3.0340873945691214
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f011,640,180,0.764922,0.9325,0.713289765,2.916592672028597
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f012,640,216,0.764906,0.717685,0.54896156261,3.1579148904437853
+test,Acoustic_guitar,Maroon 5 - Sugar ｜ Fingerstyle Guitar Cover.f401,v022_f013,640,205,0.764922,0.790244,0.604475020968,3.021913700998309
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f000,640,360,0.787187,0.753056,0.5927958934719999,1.8583525734547706
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f001,640,360,0.780547,0.758,0.591654626,1.8306584579302256
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f002,640,360,0.773906,0.762972,0.590468608632,1.8032547575650075
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f003,640,360,0.774328,0.761194,0.589413827632,1.8084523933597887
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f004,640,360,0.775141,0.757611,0.587255348151,1.8189129308371241
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f005,640,360,0.775969,0.754056,0.585124080264,1.8294403127147647
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f006,640,360,0.776375,0.75225,0.58402809375,1.834791920534692
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f007,640,360,0.776781,0.750472,0.5829523906320001,1.840100630003518
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f008,640,360,0.777203,0.748694,0.581887222882,1.8454725458227559
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f009,640,360,0.778016,0.745111,0.579708279776,1.8562865875762882
+test,Bass_guitar,Marvin Gaye - What's Going On (Bass Cover) (Play Along Tabs In Video) [0ASQjyLShxk].f398,v023_f010,640,360,0.778422,0.743333,0.5786267605259999,1.8616976958285631
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f000,640,189,0.529156,0.783068,0.41436513060799995,2.288244450406612
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f001,640,187,0.525359,0.791444,0.41579222839600005,2.2718222728984885
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f002,640,194,0.529156,0.762887,0.40368623337199994,2.288240956197334
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f003,640,191,0.529156,0.757277,0.40071766821199994,2.3413997355515446
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f004,640,199,0.529156,0.70995,0.3756743022,2.3970818243623215
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f005,640,199,0.529156,0.707136,0.374185257216,2.40662084974606
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f006,640,184,0.529156,0.761739,0.403078762284,2.4162378566617333
+train,Bass_guitar,Men I Trust ⧸⧸ Show Me How [Bass Cover + Tabs].f399,v024_f007,640,176,0.532813,0.753977,0.401728747301,2.569709444958955
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f000,553,244,0.977939,0.721107,0.705198658473,3.073600085542431
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f001,580,243,0.936897,0.726214,0.680387717958,3.079278369362743
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f002,573,238,0.931745,0.741513,0.690901030185,3.025213058873371
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f003,581,268,0.923873,0.649067,0.599655476491,3.0857737785228303
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f004,584,264,0.919127,0.686136,0.630646123272,2.9632905624152257
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f005,585,250,0.91053,0.77364,0.7044224292,2.754046067938576
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f006,568,244,0.945634,0.774262,0.732168472108,2.8431098703361775
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f007,563,250,0.954032,0.75568,0.72094290176,2.8431082786364597
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f008,551,247,0.971906,0.764858,0.743370079348,2.834641201373327
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f009,592,249,0.904578,0.758715,0.68631689727,2.8345864746425646
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f010,572,251,0.936224,0.752669,0.704666781856,2.8346408935311893
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f011,565,244,0.947823,0.774262,0.733863331626,2.8346400544891166
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f012,589,206,0.909202,0.869515,0.7905647770299999,2.9897259319152862
+train,Electric_guitar,Michael Jackson - Beat It - Metal Guitar Cover by Kfir Ochaion - EVH Guitars [maaQhzCOzhQ],v025_f013,566,218,0.946131,0.821606,0.777346906386,2.989837658966741
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f000,640,220,0.760468,0.675455,0.5136619129400001,3.2752300974225457
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f001,640,200,0.77275,0.7695,0.594631125,3.2135152696556206
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f002,640,206,0.771875,0.738058,0.5696885187499999,3.24914607310968
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f003,640,202,0.770562,0.731436,0.5636167870319999,3.337796546048384
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f004,640,151,0.771875,0.988742,0.76318523125,3.3087733491729363
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f005,640,204,0.763984,0.730294,0.557932931296,3.2819830767055564
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f006,640,232,0.763984,0.629784,0.48114489945600003,3.3464522264228957
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f007,640,236,0.763984,0.72161,0.55129849424,2.8711090713115843
+val,Electric_guitar,Muse - Supermassive Black Hole (Guitar Cover).f399,v026_f008,640,221,0.763984,0.720362,0.550345042208,3.071292423727482
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f000,640,223,0.891391,0.931928,0.830712231848,2.745117860295449
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f001,640,219,0.889141,0.93064,0.82747018024,2.7920602191765123
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f002,640,222,0.886875,0.931532,0.8261524425,2.7446794707608078
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f003,640,229,0.885,0.889956,0.78761106,2.779196325902457
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f004,640,211,0.883125,0.927963,0.8195073243750001,2.8866161536418917
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f005,640,213,0.88125,0.928638,0.8183622374999999,2.851366543199462
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f006,640,218,0.88125,0.927202,0.8170967625,2.7902829839697847
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f007,640,230,0.88125,0.897696,0.7910946,2.731630655637853
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f008,640,226,0.88125,0.932743,0.82197976875,2.6755228623950416
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f009,640,218,0.88125,0.930275,0.81980484375,2.781065774424501
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f010,640,222,0.88125,0.931532,0.820912575,2.7272713557242696
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f011,640,222,0.88125,0.931532,0.820912575,2.7272713557242696
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f012,640,225,0.88125,0.932445,0.82171715625,2.6882729454999135
+val,Acoustic_guitar,My Iron Lung - Radiohead - Acoustic Guitar - Original Vocal Track - Chords.f401,v027_f013,640,209,0.88125,0.920574,0.8112558375,2.9313934494146427
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f000,640,242,1.0,0.823554,0.823554,3.2112382420260888
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f001,640,239,1.0,0.822008,0.822008,3.2576620516861476
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f002,640,240,1.0,0.824083,0.824083,3.2359200064394806
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f003,640,242,1.0,0.826198,0.826198,3.200961632893754
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f004,640,242,1.0,0.82686,0.82686,3.198398881519911
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f005,640,239,0.992703,0.791591,0.785814760473,3.3581536223888575
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f006,640,241,0.985406,0.760498,0.749399292188,3.440963433340562
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f007,640,241,0.970813,0.694854,0.674573296302,3.7102651983119967
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f008,640,243,0.963516,0.664815,0.6405598895400001,3.8170849163180365
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f009,640,241,0.948922,0.59639,0.5659275915800001,4.2253539431819345
+val,Electric_guitar,Nirvana - Lithium - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial_trimmed,v028_f010,640,240,0.941625,0.561751,0.5289587853750001,4.469951989404557
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f000,640,360,0.927031,0.643056,0.596132846736,2.562848509478352
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f001,640,360,0.927031,0.6325,0.5863471075,2.605620729029425
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f002,640,360,0.927031,0.6325,0.5863471075,2.605620729029425
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f003,640,360,0.927031,0.6325,0.5863471075,2.605620729029425
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f004,640,360,0.927031,0.6325,0.5863471075,2.605620729029425
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f005,640,360,0.927031,0.6325,0.5863471075,2.605620729029425
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f006,640,360,0.927031,0.6325,0.5863471075,2.605620729029425
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f007,640,360,0.923781,0.645194,0.596017958514,2.5454008148453537
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f008,640,360,0.920516,0.657889,0.605597350724,2.487460481766512
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f009,640,360,0.917266,0.670583,0.6151029860780001,2.4317573083587134
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f010,640,360,0.938156,0.670222,0.628772790632,2.488478278673169
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f011,640,360,0.938766,0.667806,0.626913567396,2.4991050295045767
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f012,640,360,0.939375,0.665389,0.625049791875,2.5098100509626695
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Cover [4D3lcWpUD34],v029_f013,640,360,0.939984,0.662972,0.6231830724480001,2.5205931271104465
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f000,640,244,0.998406,0.979098,0.977537317788,2.674675911977732
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f001,640,244,0.997984,0.97791,0.9759385334399999,2.676793315151366
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f002,640,245,0.997578,0.973551,0.971193059478,2.6767144616114886
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f003,640,245,0.997156,0.972776,0.970009425056,2.677713752672134
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f004,640,244,0.996734,0.974344,0.971161792496,2.683225085077839
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f005,640,244,0.996313,0.973156,0.969567973828,2.685365963935895
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f006,640,247,0.995891,0.962591,0.958635713581,2.680729734424562
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f007,640,246,0.995469,0.965732,0.961356268308,2.6817357701520588
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f008,640,244,0.995047,0.969591,0.964788615777,2.6918147386498994
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f009,640,243,0.994625,0.968272,0.963067538,2.705426241145313
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f010,640,245,0.994203,0.967346,0.961738295238,2.6847702004098988
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f011,640,243,0.993781,0.964608,0.958609102848,2.7133981852812945
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f012,640,245,0.993375,0.96245,0.95607376875,2.6961803475611243
+train,Electric_guitar,Nirvana - Smells Like Teen Spirit - Guitar Tab ｜ Lesson ｜ Cover ｜ Tutorial [M9F23jZ9Cvk],v030_f013,640,247,0.992516,0.957895,0.95072611382,2.684742457699663
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f000,640,360,0.8775,0.993361,0.8716742775,1.5704260586030654
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f001,640,360,0.768031,0.980528,0.753075900368,1.3925032680805083
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f002,640,360,0.824484,0.999444,0.824025586896,1.466564743330625
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f003,640,360,0.786141,1.0,0.786141,1.397584
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f004,640,360,0.752719,1.0,0.752719,1.338167111111111
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f005,640,360,0.751875,0.980611,0.737296895625,1.3630957297712003
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f006,640,360,0.779578,0.974,0.759308972,1.4229121606205795
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f007,640,360,0.689078,0.99,0.68218722,1.237401571268238
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f008,640,360,0.730656,0.959444,0.701023515264,1.3538507719053952
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f009,640,360,0.765844,0.985556,0.754782149264,1.381454168453588
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f010,640,360,0.770938,0.985278,0.759588250764,1.3910352656249754
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f011,640,360,0.684063,0.995917,0.681269970771,1.2210977420809164
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f012,640,360,0.721641,0.9965,0.7191152565,1.2874233149356078
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f013,640,360,0.825859,0.985444,0.813837796396,1.4898804780157755
+train,Acoustic_guitar,Rachmaninoff - Prelude in C Sharp minor (Arr. Edith Pageaud) [GjXm_RdsxdU],v031_f014,640,360,0.859969,0.992944,0.853901058736,1.5396978860618298
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f000,640,208,1.0,1.0,1.0,3.076923076923077
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f001,640,203,1.0,1.0,1.0,3.1527093596059115
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f002,640,204,1.0,1.0,1.0,3.1372549019607843
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f003,640,201,1.0,1.0,1.0,3.18407960199005
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f004,640,210,1.0,0.990476,0.990476,3.076923668639167
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f005,640,204,1.0,1.0,1.0,3.1372549019607843
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f006,640,209,1.0,0.995215,0.995215,3.076924038461839
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f007,640,204,1.0,1.0,1.0,3.1372549019607843
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f008,640,204,1.0,1.0,1.0,3.1372549019607843
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f009,640,209,1.0,0.995215,0.995215,3.076924038461839
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f010,640,203,1.0,1.0,1.0,3.1527093596059115
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f011,640,213,1.0,0.976526,0.976526,3.076922514793002
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f012,640,209,1.0,0.995215,0.995215,3.076924038461839
+test,Acoustic_guitar,Radiohead - Jigsaw Falling Into Place (Acoustic Guitar lesson with TAB).f399,v032_f013,640,202,1.0,1.0,1.0,3.1683168316831685
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f000,640,250,0.992109,0.8764,0.8694843275999999,2.8979906891830214
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f001,640,252,0.992453,0.883651,0.876982085903,2.8523880531517034
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f002,640,253,0.992812,0.894308,0.887879714096,2.808273196449938
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f003,640,252,0.993156,0.912063,0.905820840828,2.7654898317122316
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f004,640,254,0.993516,0.918976,0.913017359616,2.724061783522968
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f005,640,251,0.993859,0.944223,0.938424526557,2.683838955542835
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f006,640,249,0.994203,0.936787,0.931356445761,2.7278145456963823
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f007,640,253,0.994563,0.924783,0.919754954829,2.720519941310962
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f008,640,254,0.994906,0.915197,0.910534986482,2.739136780146272
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f009,640,249,0.995266,0.915864,0.911528299824,2.793114931534178
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f010,640,252,0.995969,0.903056,0.899415781264,2.800983637077966
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f011,640,254,0.996312,0.891339,0.888051741768,2.81642836333301
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f012,640,254,0.996672,0.885394,0.882447408768,2.8363638420398773
+train,Electric_guitar,Radiohead - Just (Guitar Cover with TAB).f399,v033_f013,640,253,1.0,0.916996,0.916996,2.758620832342457
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f000,640,220,0.826516,0.828273,0.684580886868,2.902919909037457
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f001,640,217,0.826516,0.860645,0.71133686282,2.8323534971748363
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f002,640,202,0.826516,0.94703,0.78273544748,2.7651336857918394
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f003,640,199,0.826531,0.92789,0.76692984959,2.864768615626603
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f004,640,210,0.826516,0.910952,0.752916403232,2.7651357094137836
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f005,640,218,0.826516,0.917431,0.758271400396,2.644851755418869
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f006,640,229,0.826516,0.921397,0.761549362852,2.5069689957644674
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f007,640,212,0.826516,0.909906,0.7520518674960001,2.742198250708792
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f008,640,201,0.826531,0.956119,0.790261993189,2.752524003301302
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f009,640,233,0.826516,0.821631,0.6790911675960001,2.763112079233296
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f010,640,216,0.826516,0.886343,0.7325766709880001,2.7629668156642477
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f011,640,210,0.826516,0.859572,0.710450011152,2.9304187488213955
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f012,640,225,0.826531,0.842756,0.696563959436,2.789682317433648
+val,Bass_guitar,Radiohead - Weird Fishes (Bass Cover) ｜ Bass TAB Download.f401,v034_f013,640,212,0.825141,0.900472,0.7430163665520001,2.7663177734712545
+train,Bass_guitar,RdL3u7fh-qY,v035_f000,1920,744,0.760672,0.997782,0.7589848295039999,1.9673881831191908
+train,Bass_guitar,RdL3u7fh-qY,v035_f001,1920,744,0.777333,0.998978,0.776538565674,2.0080728956606553
+train,Bass_guitar,RdL3u7fh-qY,v035_f002,1920,744,0.749594,0.998776,0.748676496944,1.9368067805316287
+train,Bass_guitar,RdL3u7fh-qY,v035_f003,1920,744,0.736708,0.999448,0.736301337184,1.9022319675299477
+train,Bass_guitar,RdL3u7fh-qY,v035_f004,1920,744,0.732818,0.995564,0.729567219352,1.8995697170713801
+train,Bass_guitar,RdL3u7fh-qY,v035_f005,1920,744,0.744495,0.997997,0.743003776515,1.925133461678581
+train,Bass_guitar,RdL3u7fh-qY,v035_f006,1920,744,0.851307,0.99797,0.8495788467900001,2.201390112250449
+train,Bass_guitar,RdL3u7fh-qY,v035_f007,1920,744,0.880562,0.994596,0.875803442952,2.2847649342206573
+train,Bass_guitar,RdL3u7fh-qY,v035_f008,1920,744,0.794495,0.995645,0.7910349742749999,2.059277832379367
+train,Bass_guitar,RdL3u7fh-qY,v035_f009,1920,744,0.821875,0.999382,0.82136708125,2.1222793105494033
+train,Bass_guitar,RdL3u7fh-qY,v035_f010,1920,744,0.78825,0.997621,0.78637475325,2.0390444350981958
+train,Bass_guitar,RdL3u7fh-qY,v035_f011,1920,744,0.804057,0.966452,0.777082495764,2.1470138262961975
+train,Bass_guitar,RdL3u7fh-qY,v035_f012,1920,744,0.748396,0.999677,0.748154268092,1.9319685419680879
+train,Bass_guitar,RdL3u7fh-qY,v035_f013,1920,744,0.750833,0.987177,0.741205068441,1.9628025656868997
+train,Bass_guitar,RdL3u7fh-qY,v035_f014,1920,744,0.733125,0.999731,0.732927789375,1.8924445514553092
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f000,640,211,0.997375,1.0,0.997375,3.02521327014218
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f001,640,212,0.997375,0.995283,0.992670382125,3.025213327492196
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f002,640,212,0.997375,0.995283,0.992670382125,3.025213327492196
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f003,640,210,0.997672,0.999904,0.997576223488,3.0408161088226375
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f004,640,209,0.997969,0.999809,0.9977783879209999,3.0565654307915393
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f005,640,213,0.998266,0.988545,0.98683086297,3.0342419362150235
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f006,640,212,0.998562,0.992547,0.991119717414,3.037162766551942
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f007,640,212,0.998859,0.991887,0.990755256933,3.040087627145446
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f008,640,210,0.999156,0.999428,0.998584482768,3.046789620805958
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f009,640,210,0.99975,0.999238,0.9989881905,3.0491806184884314
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f010,640,211,0.999719,0.99346,0.99318083774,3.052284976924441
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f011,640,208,0.999687,0.999039,0.998726300793,3.0789188410062067
+train,Electric_guitar,Red Hot Chili Peppers - I Could Die For You (Guitar lesson with TAB).f401,v036_f012,640,209,0.999656,0.998947,0.998603362232,3.0643743459949455
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f000,640,210,0.999594,0.994,0.993596436,3.064770336303535
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f001,640,208,0.999531,0.998558,0.9980896762979999,3.0799212464373626
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f002,640,210,0.9995,0.990857,0.9903615715,3.0742026731357184
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f003,640,211,0.999469,0.985118,0.9845949023420001,3.077362041234139
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f004,640,208,0.999437,0.998269,0.997706974553,3.0805231548117487
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f005,640,211,0.999406,0.983981,0.983396515286,3.080723763252644
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f006,640,213,0.999375,0.974648,0.9740388449999999,3.080924499315087
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f007,640,206,0.999344,0.997961,0.997306337584,3.111101594403416
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f008,640,212,0.999312,0.979057,0.978383408784,3.0813230929314908
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f009,640,210,0.99925,0.98819,0.9874488575,3.0817285474790608
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f010,640,211,0.999219,0.983412,0.982643955228,3.0819294919094236
+train,Electric_guitar,Red Hot Chili Peppers - Sick Love (Guitar lesson with TAB).f401,v037_f011,640,210,0.999188,0.988,0.9871977439999999,3.0821299402352036
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f000,302,109,0.987152,0.988624,0.9759221588479999,2.76651688693142
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f001,317,117,0.912461,0.965385,0.880876162485,2.5608678332089196
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f002,301,108,0.954817,1.0,0.954817,2.661110342592593
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f003,322,107,0.902702,1.0,0.902702,2.71654246728972
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f004,277,105,0.96426,1.0,0.96426,2.5438097142857146
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f005,258,98,0.98876,1.0,0.98876,2.6030620408163263
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f006,278,101,0.967626,1.0,0.967626,2.663366613861386
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f007,282,95,0.951667,1.0,0.951667,2.824948357894737
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f008,273,96,0.931575,1.0,0.931575,2.64916640625
+test,Bass_guitar,Sade ⧸⧸ Smooth Operator [Bass Cover + Tabs].f399,v038_f009,289,97,0.922145,1.0,0.922145,2.747421701030928
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f000,640,215,1.0,1.0,1.0,2.9767441860465116
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f001,640,197,1.0,0.999137,0.999137,3.2515370409333304
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f002,640,194,1.0,0.997422,0.997422,3.3074957963278817
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f003,640,188,0.999469,0.997606,0.997076271214,3.4106126662975846
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f004,640,208,0.998938,0.940337,0.939338362106,3.2686742993367113
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f005,640,206,0.997875,0.959612,0.9575728245,3.2306746630484837
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f006,640,205,0.996812,0.974488,0.9713813322560001,3.19347025209586
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f007,640,201,0.994688,0.999752,0.994441317376,3.1679514230972066
+test,Bass_guitar,Stevie Wonder - I Wish (Bass Cover) Tabs [yns5fFjaT_k].f399,v039_f008,640,205,0.994156,1.0,0.994156,3.103706536585366
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f000,640,360,0.726641,0.992028,0.720848217948,1.3021872590513797
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f001,640,360,0.729516,0.986722,0.7198294865520001,1.31436953197895
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f002,640,360,0.732391,0.981444,0.718800752604,1.3266456817143355
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f003,640,360,0.735266,0.976139,0.7177218179739999,1.3390916207174959
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f004,640,360,0.738141,0.970861,0.716632309401,1.351635987712625
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f005,640,360,0.741016,0.965583,0.715512452328,1.3643174929320192
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f006,640,360,0.743875,0.960278,0.7143267972499999,1.3771474973335267
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f007,640,360,0.749625,0.949694,0.71191436475,1.4032590146580548
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f008,640,360,0.745563,0.944416,0.704121626208,1.4034549746439422
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f009,640,360,0.742094,0.944416,0.7008454471040001,1.3969248956203857
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f010,640,360,0.738625,0.944444,0.6975899495,1.3903535954605153
+train,Bass_guitar,Stevie Wonder - Isn't She Lovely (Bass Cover) (Play Along Tabs In Video) [xIDiAuz2OB8].f399,v040_f011,640,360,0.735156,0.944444,0.694313673264,1.383823710034687
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f000,640,158,0.879844,0.996456,0.876725832864,3.5766005355892676
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f001,640,160,0.879844,0.987562,0.868900500328,3.563701316980604
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f002,640,161,0.879844,0.98323,0.86508901612,3.5571702671187104
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f003,640,158,0.879844,0.996455,0.87672495302,3.5766041249139593
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f004,640,160,0.879844,0.992938,0.8736305416719999,3.544406599404998
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f005,640,160,0.879844,0.994688,0.875170268672,3.538170763093553
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f006,640,160,0.879844,0.9965,0.876764546,3.531737079779227
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f007,640,169,0.879844,0.996686,0.8769281969839999,3.3430324189037024
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f008,640,168,0.886281,1.0,0.886281,3.3763085714285714
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f009,640,169,0.90175,0.994911,0.8971609942500001,3.432378617387435
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f010,640,168,0.917203,0.998691,0.9160023812729999,3.4986864472260852
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f011,640,168,0.932672,0.997976,0.930784271872,3.5602421205281396
+train,Electric_guitar,Stevie Wonder - Isn't She Lovely (guitar cover with tabs & chords).f399,v041_f012,640,169,0.948125,0.997337,0.9456001431250001,3.6001196630413768
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f000,640,264,1.0,0.879924,0.879924,2.7550588735418335
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f001,640,266,1.0,0.874398,0.874398,2.7516245892533893
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f002,640,264,1.0,0.882083,0.882083,2.748315548811647
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f003,640,266,1.0,0.876541,0.876541,2.744897315235665
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f004,640,266,1.0,0.878684,0.878684,2.7382028551720357
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f005,640,265,1.0,0.883057,0.883057,2.7349246307119945
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f006,640,265,1.0,0.885245,0.885245,2.728164903075015
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f007,640,266,1.0,0.88297,0.88297,2.724911421219277
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f008,640,265,1.0,0.887396,0.887396,2.7215519786235705
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f009,640,263,1.0,0.89578,0.89578,2.7165822814146634
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f010,640,269,1.0,0.877361,0.877361,2.7117482497328114
+train,Bass_guitar,Stevie Wonder - Superstition (Bass Cover) TABS [rUtahs8QKeY].f399,v042_f011,640,263,1.0,0.898479,0.898479,2.7084217617168873
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f000,640,213,1.0,1.0,1.0,3.004694835680751
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f001,640,210,1.0,1.0,1.0,3.0476190476190474
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f002,640,211,1.0,1.0,1.0,3.0331753554502368
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f003,640,207,1.0,1.0,1.0,3.0917874396135265
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f004,640,232,1.0,1.0,1.0,2.7586206896551726
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f005,640,229,1.0,1.0,1.0,2.7947598253275108
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f006,640,232,1.0,1.0,1.0,2.7586206896551726
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f007,640,229,1.0,1.0,1.0,2.7947598253275108
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f008,640,233,1.0,0.995708,0.995708,2.75862111771707
+train,Acoustic_guitar,"Take Me Home, Country Roads - John Denver ｜ EASY Guitar Tutorial with Chords ⧸ Lyrics [pA0hfMRLE-w]",v043_f009,640,222,1.0,1.0,1.0,2.8828828828828827
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f000,640,229,0.920469,0.973799,0.896351791731,2.6417050969033533
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f001,640,234,0.920469,1.0,0.920469,2.517522051282051
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f002,640,216,0.920469,0.98287,0.90470136603,2.774848714026835
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f003,640,219,0.920469,0.969406,0.892308171414,2.7748487924493457
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f004,619,225,0.954927,1.0,0.954927,2.6271102799999997
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f005,640,225,0.923594,1.0,0.923594,2.627111822222222
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f006,640,220,0.923594,0.999999,0.923593076406,2.686821595912505
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f007,640,220,0.928031,1.0,0.928031,2.6997265454545456
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f008,640,230,0.930078,0.956522,0.889640068716,2.7056807166325316
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f009,640,229,0.934187,0.960699,0.897472516713,2.71763403203629
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f010,640,220,0.936234,1.0,0.936234,2.723589818181818
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f011,640,221,0.938281,0.995475,0.934035278475,2.7295450374483
+train,Acoustic_guitar,The Beach Boys - God Only Knows (acoustic guitar cover).f399,v044_f012,640,231,0.937031,1.0,0.937031,2.5961032034632034
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f000,640,360,0.736563,0.864667,0.6368817195209999,1.5143926313058473
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f001,640,360,0.732672,0.844278,0.618578850816,1.5427714567950368
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f002,640,360,0.728766,0.823889,0.600422290974,1.5725225121345232
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f003,640,360,0.713187,0.742333,0.529422245271,1.7079774171429802
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f004,640,360,0.709297,0.721944,0.512072713368,1.746634703584273
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f005,640,360,0.709266,0.720388,0.510946715208,1.7503308402323932
+train,Bass_guitar,The Jackson 5 - I Want You Back (Bass Cover) (Play Along Tabs In Video) [r7KGQy82FRA].f398,v045_f006,640,360,0.709156,0.715722,0.507558550632,1.7614685279728413
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f000,640,180,0.994953,0.996889,0.991857701217,3.5486505184295005
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f001,640,180,0.997156,0.998444,0.9956044252640001,3.5509688631065495
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f002,640,179,0.99825,0.999218,0.9974693685,3.5719552802023022
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f003,640,181,0.999344,1.0,0.999344,3.533592044198895
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f004,640,180,0.999469,1.0,0.999469,3.5536675555555557
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f005,640,180,0.999734,0.995556,0.995291182104,3.5704769774656353
+train,Bass_guitar,The Rolling Stones - Don't Stop ｜ Bass cover + TAB_trimmed,v046_f006,640,178,0.999796,1.0,0.999796,3.594772134831461
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f000,387,214,1.0,1.0,1.0,1.808411214953271
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f001,494,238,0.928745,1.0,0.928745,1.9277312184873951
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f002,572,237,0.876521,0.993797,0.871083940237,2.128689543941491
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f003,569,223,0.899262,0.993408,0.893334064896,2.3097554053901797
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f004,543,215,0.899632,0.996279,0.896284469328,2.2805798795924286
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f005,552,232,0.882065,0.990517,0.873700377605,2.118798949750832
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f006,497,232,0.946459,0.99569,0.94237976171,2.0363201735687713
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f007,540,226,0.889185,1.0,0.889185,2.1246013274336284
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f008,560,227,0.906125,0.995595,0.902133519375,2.2452648409636518
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f009,574,228,0.887927,1.0,0.887927,2.2353951666666667
+train,Acoustic_guitar,The Smiths - Heaven Knows I'm Miserable Now (acoustic guitar cover).f399,v047_f010,579,228,0.848135,1.0,0.848135,2.153816513157895
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f000,640,160,0.933156,0.779375,0.7272784575,4.789252927024859
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f001,640,159,0.933156,0.832389,0.7767487896840001,4.512433036286531
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f002,640,163,0.933156,0.889571,0.830108516076,4.118755443661053
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f003,640,184,0.930594,0.696739,0.648381132966,4.645711946155123
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f004,640,168,0.928016,0.878155,0.81494189048,4.025825791140569
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f005,640,161,0.926766,0.923602,0.8559629311320001,3.988773040513094
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f006,640,145,0.926766,0.853103,0.7906268548979999,4.794911492879927
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f007,640,166,0.912703,0.960843,0.876964288629,3.6622579752977713
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f008,640,164,0.928016,0.895122,0.8306875379519999,4.045846101043809
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f009,640,172,0.886984,0.943023,0.836446312632,3.4998145128966622
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f010,640,163,0.906203,0.889571,0.806131908913,3.999790538036488
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f011,640,169,0.906203,0.893491,0.809684224673,3.840860931510461
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f012,640,174,0.904922,0.849425,0.76866336985,3.9184727735022915
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f013,634,170,0.920662,0.845882,0.778771413884,4.059109537876024
+test,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic cover).f399,v048_f014,640,166,0.906,0.842168,0.763004208,4.147642807839731
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f000,640,259,0.9975,0.932355,0.9300241125,2.643697802730575
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f001,640,255,0.9975,0.952157,0.9497766075,2.6293241679310304
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f002,640,266,0.9975,0.84782,0.84570045,2.830789554386545
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f003,640,257,0.9975,0.952529,0.9501476775000001,2.6078436379438363
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f004,640,254,0.9975,0.962402,0.959995995,2.611575855797945
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f005,640,251,0.9975,0.97251,0.970078725,2.615321482371099
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f006,640,237,0.9975,1.0,0.9975,2.69367088607595
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f007,640,256,0.9975,0.925781,0.9234665475,2.6936716134809426
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f008,640,255,0.994563,0.927922,0.922876888086,2.690051661289482
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f009,640,238,0.991625,0.992647,0.9843335813749999,2.686307037495444
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f010,640,253,0.991641,0.93166,0.9238722540600001,2.69250474672307
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f011,640,250,0.991641,0.9608,0.9527686728,2.6421741881765195
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f012,640,253,0.991625,0.915415,0.907748399375,2.74024185535928
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f013,640,223,0.991624,1.0,0.991624,2.8459164125560537
+train,Acoustic_guitar,The Smiths - There Is A Light That Never Goes Out (acoustic guitar cover).f399,v049_f014,640,251,0.989281,0.948327,0.938161882887,2.6599152845713694
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f000,529,173,0.824575,1.0,0.824575,2.5213882947976876
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f001,508,188,0.816339,0.996277,0.813299769903,2.2140952681727692
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f002,519,177,0.856724,0.988531,0.8468982324440001,2.5412344346805034
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f003,516,161,0.88469,0.987391,0.87353494379,2.871612132534406
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f004,522,160,0.873755,0.987312,0.86266879656,2.887259232643784
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f005,539,166,0.845455,0.978735,0.827476399425,2.8048268415814093
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f006,503,162,0.904573,0.987469,0.893237795737,2.8442850632885626
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f007,536,167,0.847575,0.987844,0.8372718783,2.7538361108048597
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f008,527,170,0.839089,0.988059,0.829069438251,2.6326119189238697
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f009,501,161,0.882635,1.0,0.882635,2.7465846894409935
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f010,562,169,0.786833,1.0,0.786833,2.6165689112426036
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f011,506,181,0.891897,0.88895,0.79285183815,2.804847869747629
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f012,545,181,0.828073,0.894751,0.7409191448229999,2.786662409877779
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f013,534,174,0.845131,0.896552,0.757703888312,2.8929475329392207
+train,Acoustic_guitar,The Smiths - This Charming Man (acoustic guitar cover).f399,v050_f014,640,166,0.705156,0.891567,0.628693819452,3.049320729613993
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f000,640,360,0.805516,0.917806,0.739307417896,1.5602735702800423
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f001,640,360,0.805813,0.919722,0.741123943986,1.5575972352998455
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f002,640,360,0.806422,0.923611,0.7448202298419999,1.552210953649438
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f003,640,360,0.807016,0.9275,0.74850734,1.5468410901467506
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f004,640,360,0.807313,0.929444,0.750352223972,1.5441738406091285
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f005,640,360,0.8085,0.937222,0.757743987,1.5336103221364132
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f006,640,360,0.811828,0.932861,0.7573226799080001,1.5471220018607035
+train,Bass_guitar,The Trammps - Disco Inferno (Bass Cover) (Play Along Tabs In Video) [86c1zXcx8_8].f398,v051_f007,640,360,0.821844,0.919833,0.755959232052,1.588392675626989
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f000,640,234,0.833344,0.734615,0.61218700256,3.102620356229389
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f001,640,236,0.833219,0.728814,0.607261672266,3.1003478928129025
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f002,640,234,0.833094,0.73547,0.61271564418,3.0980837998935273
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f003,640,237,0.832969,0.726582,0.6052202819579999,3.0958209310347353
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f004,640,234,0.832844,0.736325,0.6132438583,3.093557779002386
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f005,640,237,0.832719,0.727426,0.605741451294,3.0913009133957927
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f006,640,232,0.832594,0.743534,0.6190619471959999,3.0890464114388294
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f007,640,234,0.832344,0.738034,0.614298171696,3.084541376489986
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f008,640,236,0.832219,0.732203,0.6093532484570001,3.0822942336288746
+train,Electric_guitar,Top 20 METALLICA Clean & Acoustic Guitar Riffs ｜ With Tabs_trimmed,v052_f009,640,234,0.832094,0.738889,0.6148251035660001,3.0800467317454308
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f000,640,164,1.0,1.0,1.0,3.902439024390244
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f001,640,170,1.0,1.0,1.0,3.764705882352941
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f002,640,162,1.0,1.0,1.0,3.950617283950617
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f003,640,171,1.0,0.960234,0.960234,3.89768541676251
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f004,640,178,1.0,0.934831,0.934831,3.8461557414950174
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f005,640,175,1.0,0.963429,0.963429,3.7959650966940552
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f006,640,174,1.0,0.981609,0.981609,3.7470733454361462
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f007,640,173,1.0,1.0,1.0,3.699421965317919
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f008,640,175,1.0,0.988571,0.988571,3.699423569114264
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f009,640,173,1.0,1.0,1.0,3.699421965317919
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f010,640,175,1.0,0.988571,0.988571,3.699423569114264
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f011,640,171,1.0,1.0,1.0,3.742690058479532
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f012,640,173,1.0,1.0,1.0,3.699421965317919
+val,Acoustic_guitar,Without You - Mariah Carey ｜ EASY Guitar Tutorial with Chords - Guitar Lessons [YAkWsqjMl8k],v053_f013,640,169,1.0,1.0,1.0,3.78698224852071
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f000,640,246,0.825375,0.997967,0.8236970126250001,2.1516914619128005
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f001,640,233,0.845531,1.0,0.845531,2.3224885836909874
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f002,640,240,0.822813,1.0,0.822813,2.194168
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f003,640,243,0.807969,1.0,0.807969,2.1279841975308647
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f004,640,248,0.822813,1.0,0.822813,2.123388387096774
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f005,640,245,0.84125,1.0,0.84125,2.197551020408164
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f006,640,246,0.860625,0.995934,0.85712569875,2.248165430885884
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f007,640,243,0.811406,1.0,0.811406,2.1370363786008233
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f008,640,250,0.824375,1.0,0.824375,2.1104000000000003
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f009,640,248,0.854734,0.995242,0.850667175628,2.216310366011807
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f010,640,235,0.816922,0.994978,0.8128194177160001,2.236038235080404
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f011,640,246,0.816922,0.995203,0.813003225166,2.1355698570596
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f012,640,244,0.852813,0.995164,0.8486887963320001,2.247756708820907
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f013,640,238,0.838984,0.995042,0.8348243173279999,2.2673328649156805
+train,Electric_guitar,[🎼TABS] Hippocampal Pain (海馬成長痛) ⧸ ZUTOMAYO (ずっと真夜中でいいのに。) Cover.f401,v054_f014,640,244,0.825156,0.995164,0.821165545584,2.174861235492217
+train,Bass_guitar,_OniCyc9Bp0,v055_f000,1920,708,0.982172,0.986907,0.969312422004,2.6988533753794366
+train,Bass_guitar,_OniCyc9Bp0,v055_f001,1920,708,0.939583,0.99428,0.93420858524,2.562680225806869
+train,Bass_guitar,_OniCyc9Bp0,v055_f002,1920,708,0.948661,0.995579,0.944466969719,2.5840641475965245
+train,Bass_guitar,_OniCyc9Bp0,v055_f003,1920,708,0.973964,0.99613,0.97019475932,2.651519686270613
+train,Bass_guitar,_OniCyc9Bp0,v055_f004,1920,708,0.915583,0.991949,0.908211641267,2.503089321278153
+train,Bass_guitar,_OniCyc9Bp0,v055_f005,1920,708,0.981984,0.983333,0.9656172726719999,2.7081440952628646
+train,Bass_guitar,_OniCyc9Bp0,v055_f006,1920,708,0.664391,0.899082,0.597341989062,2.003975505109373
+train,Bass_guitar,_OniCyc9Bp0,v055_f007,1920,708,0.60375,0.858065,0.51805674375,1.9081166760014925
+train,Bass_guitar,_OniCyc9Bp0,v055_f008,1920,708,0.802703,0.805367,0.6464705070010001,2.702894077998297
+train,Bass_guitar,_OniCyc9Bp0,v055_f009,1920,708,0.695016,0.929223,0.6458248525679999,2.028349656156135
+train,Bass_guitar,_OniCyc9Bp0,v055_f010,1920,708,0.909094,0.967924,0.879933900856,2.5470384668806116
+train,Bass_guitar,_OniCyc9Bp0,v055_f011,1920,708,0.814651,0.959138,0.781362730838,2.3033422206684104
+train,Bass_guitar,_OniCyc9Bp0,v055_f012,1920,708,0.671875,0.965452,0.6486630624999999,1.8872340606317919
+train,Bass_guitar,_OniCyc9Bp0,v055_f013,1920,708,0.683365,0.966681,0.660595961565,1.9170680093422576
+train,Bass_guitar,_OniCyc9Bp0,v055_f014,1920,708,0.711661,0.959958,0.683164670238,2.0104297642117888
+train,Bass_guitar,_OniCyc9Bp0,v055_f015,1920,708,0.71113,0.945494,0.67236914822,2.0396619498306925
+train,Bass_guitar,_OniCyc9Bp0,v055_f016,1920,708,0.722198,0.919562,0.664105837276,2.129821644269182
+train,Bass_guitar,_OniCyc9Bp0,v055_f017,1920,708,0.660573,0.913517,0.6034446652409999,1.9609754463022155
+train,Bass_guitar,_OniCyc9Bp0,v055_f018,1920,708,0.688083,0.913701,0.628702125183,2.042230222589413
+train,Bass_guitar,_OniCyc9Bp0,v055_f019,1920,708,0.65901,0.975014,0.64254397614,1.832943693846308
+train,Bass_guitar,ajs9NoMvcnE,v056_f000,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f001,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f002,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f003,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f004,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f005,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f006,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f007,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f008,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f009,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f010,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f011,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f012,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,ajs9NoMvcnE,v056_f013,1500,632,0.895027,0.793354,0.710073250558,2.6775852179959703
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f000,640,173,0.917109,0.839884,0.7702651753559999,4.0395735353819715
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f001,640,172,0.914359,0.842209,0.770081379031,4.039693290515332
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f002,640,170,0.911609,0.843647,0.769076198023,4.067980760562039
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f003,640,172,0.906109,0.848488,0.7688226131920001,3.973619393666172
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f004,640,171,0.903359,0.854327,0.771763984393,3.957492562611286
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f005,640,171,0.904547,0.860818,0.7786503394459999,3.9328163030135124
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f006,640,172,0.906328,0.868721,0.787346166488,3.882009593199605
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f007,640,172,0.906922,0.872558,0.7913420464759999,3.8674718338174574
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f008,640,171,0.907516,0.876959,0.795854323844,3.8731013777281618
+train,Bass_guitar,bassChildish Gambino - Redbone ｜ Bass cover + TAB.f399,v057_f009,640,172,0.908703,0.884128,0.803409765984,3.8243562754672165
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f000,640,360,1.0,0.632028,0.632028,2.8128149034184844
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f001,640,360,1.0,0.631583,0.631583,2.814796753202315
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f002,640,360,1.0,0.6315,0.6315,2.8151667106536467
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f003,640,360,1.0,0.631806,0.631806,2.813803252545525
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f004,640,360,1.0,0.632528,0.632528,2.8105914327551944
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f005,640,360,1.0,0.633139,0.633139,2.8078791193999706
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f006,640,360,1.0,0.633028,0.633028,2.8083714745284216
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f007,640,360,1.0,0.632888,0.632888,2.808992709259423
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f008,640,360,0.998328,0.631528,0.630472085184,2.810335144812793
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f009,640,360,1.0,0.631083,0.631083,2.8170268851763995
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f010,640,360,1.0,0.63275,0.63275,2.8096053382501425
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f011,640,360,1.0,0.632167,0.632167,2.8121964255928855
+train,Acoustic_guitar,clideo_editor_0b7adadfa9b048cd9f1508aaa809d1e5,v058_f012,640,360,0.999375,0.633583,0.633187010625,2.8041577294003575
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f000,640,360,0.998406,0.661556,0.660501479736,2.682983753453978
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f001,640,360,0.997656,0.661556,0.660005312736,2.680968303010881
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f002,640,360,0.997969,0.646222,0.644909523118,2.745445235710191
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f003,640,360,0.997547,0.638056,0.6364908486319999,2.7794063356333756
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f004,640,360,0.997141,0.628167,0.626371070547,2.8220124761585867
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f005,640,360,0.997734,0.655667,0.654181258578,2.70525942793115
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f006,640,360,0.995937,0.635111,0.6325305440069999,2.787787751537395
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f007,640,360,0.994391,0.638833,0.635249785703,2.767243117093548
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f008,640,360,0.998812,0.638889,0.638129999868,2.7793024731647873
+train,Acoustic_guitar,clideo_editor_ad435664d3c04211ade04d31fcffd62c,v059_f009,640,360,0.998125,0.635417,0.634225593125,2.792566841057832
+train,Bass_guitar,kxJ3yC113e0,v060_f000,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f001,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f002,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f003,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f004,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f005,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f006,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+train,Bass_guitar,kxJ3yC113e0,v060_f007,1440,576,0.851167,0.809965,0.689415479155,2.627172161760076
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f000,640,311,0.989922,0.954277,0.944659796394,2.1347454888887833
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f001,640,312,0.966547,0.943558,0.911993154226,2.101259819555886
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f002,640,292,0.943156,1.0,0.943156,2.0671912328767124
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f003,640,320,0.960203,0.961469,0.9232054182070001,1.99736652975811
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f004,640,323,0.97725,0.956657,0.9348930532499999,2.024076287766677
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f005,640,360,0.994297,0.941666,0.936295678802,1.877140208004867
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f006,640,360,0.994922,0.924444,0.9197496733680001,1.9133124583232972
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f007,640,360,0.995219,0.915833,0.9114544024269999,1.9318786527917449
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f008,640,360,0.995531,0.907222,0.903167624882,1.9508266872814912
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f009,640,360,0.995844,0.898611,0.894876372684,1.970139841748357
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f010,640,360,0.996156,0.89,0.8865788400000001,1.9898247191011238
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f011,640,360,0.996468,0.881389,0.878275934052,2.0098942313401538
+val,Bass_guitar,my fingers are burning [RoWrPWo1UXI],v061_f012,640,360,1.0,0.8625,0.8625,2.0611916264090175
+train,Electric_guitar,umhkTZa2keI,v062_f000,1920,580,0.998688,0.999982,0.9986700236160001,3.306061164273371
+train,Electric_guitar,umhkTZa2keI,v062_f001,1920,580,0.998432,0.997155,0.99559146096,3.3145841989425433
+train,Electric_guitar,umhkTZa2keI,v062_f002,1920,580,0.99802,0.981345,0.9794019369,3.3665941588611403
+train,Electric_guitar,umhkTZa2keI,v062_f003,1920,580,0.997796,0.986983,0.9848076894680001,3.3466116717169463
+train,Electric_guitar,umhkTZa2keI,v062_f004,1920,580,0.998568,0.999776,0.9983443207680001,3.306345035080961
+train,Electric_guitar,umhkTZa2keI,v062_f005,1920,580,0.998766,1.0,0.998766,3.306259862068966
+train,Electric_guitar,umhkTZa2keI,v062_f006,1920,580,0.998979,0.997379,0.996360676041,3.3156552980534393
+train,Electric_guitar,umhkTZa2keI,v062_f007,1920,580,0.997333,0.992103,0.989457061299,3.327795740896898
+train,Electric_guitar,umhkTZa2keI,v062_f008,1920,580,0.998156,0.985707,0.983889356292,3.352152872734127
+train,Electric_guitar,umhkTZa2keI,v062_f009,1920,580,0.998042,0.987241,0.985307982122,3.3465619564157008
+train,Electric_guitar,umhkTZa2keI,v062_f010,1920,580,0.997729,0.979448,0.9772236735919999,3.3721310722802627
+train,Electric_guitar,umhkTZa2keI,v062_f011,1920,580,0.998271,0.982483,0.980784286893,3.3635403781839583
+train,Electric_guitar,umhkTZa2keI,v062_f012,1920,580,0.99875,1.0,0.99875,3.3062068965517244
+train,Electric_guitar,umhkTZa2keI,v062_f013,1920,580,0.998344,0.99281,0.9911659066399999,3.3287969465977625
+train,Electric_guitar,umhkTZa2keI,v062_f014,1920,580,0.998468,0.992103,0.990583098204,3.3315828893878408
+train,Electric_guitar,umhkTZa2keI,v062_f015,1920,580,0.998172,0.98819,0.98638358868,3.3437836015759914
+train,Electric_guitar,umhkTZa2keI,v062_f016,1920,580,0.998651,0.988776,0.9874421411759999,3.343405556378586
+train,Electric_guitar,umhkTZa2keI,v062_f017,1920,580,0.998682,0.99081,0.9895041124199999,3.336645565853643
+train,Electric_guitar,umhkTZa2keI,v062_f018,1920,580,0.997547,0.975121,0.972729028187,3.386476705684871
+train,Electric_guitar,umhkTZa2keI,v062_f019,1920,580,0.99776,0.973982,0.97180028032,3.391160878920158
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f000,640,197,0.918437,0.726396,0.667148963052,4.107614470360771
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f001,640,214,0.918437,0.601214,0.552177182518,4.5686352557251055
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f002,640,194,0.918437,0.663196,0.609103744652,4.5686271595907675
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f003,640,174,0.918437,0.732184,0.6724648764079999,4.613811665455364
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f004,640,176,0.918437,0.727273,0.6679544323009999,4.59218327793127
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f005,640,188,0.918437,0.737234,0.6771029832579999,4.240979176968495
+test,Electric_guitar,Запись 2026-10-25 024243,v063_f006,640,184,0.918438,0.751141,0.6898764377579999,4.252952450367826
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f000,640,199,0.793031,0.692513,0.5491842769030001,3.682893255847085
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f001,640,194,0.793031,0.756701,0.600087350731,3.4573559996194554
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f002,640,189,0.793031,0.750265,0.594983403215,3.5792632987490807
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f003,640,186,0.793031,0.746236,0.591788281316,3.6566298291750887
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f004,640,202,0.793031,0.765842,0.6073364471020001,3.2807987357007513
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f005,640,201,0.824594,0.765174,0.6309578893560001,3.4313410222032945
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f006,640,207,0.861406,0.796618,0.6862115249080001,3.3432388562745623
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f007,640,224,0.861406,0.759375,0.65413018125,3.2410337448559674
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f008,640,218,0.929797,0.801101,0.744861306497,3.4074096350585577
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f009,640,224,0.942094,0.818393,0.771003134942,3.2890031352383793
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f010,640,211,0.954375,0.909953,0.868436394375,3.18124862477273
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f011,640,205,0.974531,0.95122,0.92699337782,3.1984590777132933
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f012,640,229,0.974531,0.890786,0.868098571366,3.057502124344393
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f013,640,225,0.974531,0.933333,0.909561941823,2.9700002988096306
+train,Electric_guitar,Запись 2026-10-25 024458,v064_f014,640,229,1.0,0.939563,0.939563,2.9745315910987458
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f000,640,210,0.979688,1.0,0.979688,2.9857158095238097
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f001,640,210,0.979688,1.0,0.979688,2.9857158095238097
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f002,640,210,0.876563,1.0,0.876563,2.671430095238095
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f003,640,210,0.876563,1.0,0.876563,2.671430095238095
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f004,640,210,0.876563,1.0,0.876563,2.671430095238095
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f005,640,210,0.960938,0.995238,0.9563620132439999,2.9425855447450284
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f006,640,210,0.960938,0.995238,0.9563620132439999,2.9425855447450284
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f007,640,210,0.960938,0.995238,0.9563620132439999,2.9425855447450284
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f008,640,210,0.979672,0.990476,0.970341603872,3.01437596430307
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f009,640,210,0.882812,1.0,0.882812,2.690474666666667
+train,Bass_guitar,Запись 2026-10-25 025352,v065_f010,640,210,0.875,1.0,0.875,2.6666666666666665
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f000,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f001,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f002,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f003,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f004,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f005,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f006,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f007,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f008,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f009,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+val,Bass_guitar,Запись 2026-10-25 025902,v066_f010,640,270,0.929375,0.861852,0.8009837025,2.5560803513398622
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f000,640,202,0.997937,0.959653,0.957673235861,3.2947123533812803
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f001,640,202,0.99889,0.953168,0.95210998352,3.3202961072969295
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f002,640,202,0.998719,0.956089,0.954864249991,3.3095854233463435
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f003,640,202,0.995906,0.949802,0.945913510612,3.322108968578985
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f004,640,202,0.997672,0.963465,0.96122205348,3.280805208387445
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f005,640,202,0.998828,0.966287,0.9651545116360001,3.275014115222947
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f006,640,202,0.99814,0.965248,0.96345263872,3.276281082557268
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f007,640,202,0.998281,0.966634,0.964972356154,3.272045567453147
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f008,640,202,1.0,0.964554,0.964554,3.2847480096326054
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f009,640,202,1.0,0.965594,0.965594,3.281210148036513
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f010,640,202,0.997172,0.986386,0.983596500392,3.2029619557487314
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f011,640,202,0.996156,0.963119,0.959416770564,3.2769967384945975
+train,Acoustic_guitar,Запись 2026-10-26 103815,v067_f012,640,202,0.997891,0.954059,0.952046889569,3.313877707233146
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f000,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f001,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f002,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f003,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f004,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f005,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f006,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f007,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f008,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f009,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f010,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f011,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f012,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f013,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104410,v068_f014,640,366,0.996063,0.994398,0.990483055074,1.7515617571603337
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f000,640,346,0.99814,0.977428,0.97560998392,1.8889069273964056
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f001,640,346,1.0,0.978006,0.978006,1.8913084200495287
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f002,640,346,1.0,0.978873,0.978873,1.8896332646410305
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f003,640,346,1.0,0.973324,0.973324,1.900406218955825
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f004,640,346,1.0,0.966329,0.966329,1.9141627568446766
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f005,640,346,1.0,0.97237,0.97237,1.9022707227279323
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f006,640,346,1.0,0.969335,0.969335,1.908226756135866
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f007,640,346,1.0,0.971098,0.971098,1.9047624263039977
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f008,640,346,1.0,0.970954,0.970954,1.9050449173276587
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f009,640,346,1.0,0.976214,0.976214,1.8947802250930224
+train,Acoustic_guitar,Запись 2026-10-26 104926,v069_f010,640,346,1.0,0.974249,0.974249,1.8986018796621393
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f000,640,358,0.924953,0.919134,0.850155750702,1.7990274133802386
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f001,640,358,0.918703,0.914385,0.840048242655,1.7961515972071835
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f002,640,358,0.920438,0.936313,0.8618180650939999,1.7573992395597886
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f003,640,358,0.921203,0.927793,0.8546856949789999,1.7750116156893911
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f004,640,358,0.931453,0.924469,0.861099423457,1.8012149399294903
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f005,640,358,0.923219,0.927486,0.856272697434,1.7794849456505821
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f006,640,358,0.927859,0.930307,0.863193722713,1.7830053373442476
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f007,640,358,0.921406,0.91986,0.84756452316,1.7907140836466855
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f008,640,358,0.919281,0.933073,0.857756280513,1.7612848880009129
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f009,640,358,0.920047,0.917654,0.8442848097379999,1.7923713728448154
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f010,640,358,0.900125,0.867206,0.78059380075,1.8555706616111791
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f011,640,358,0.924172,0.936117,0.865133120124,1.7648980431425922
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f012,640,358,0.926984,0.924916,0.8573823333439999,1.7917065988248224
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f013,640,358,0.929656,0.93514,0.86935851184,1.7772257205714603
+test,Acoustic_guitar,Запись 2026-10-26 142022,v070_f014,640,358,0.927187,0.916872,0.850111799064,1.8078215995107192
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f000,640,360,1.0,0.774166,0.774166,2.2963780090804526
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f001,640,360,1.0,0.78675,0.78675,2.259647636196731
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f002,640,360,1.0,0.799333,0.799333,2.224076546042485
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f003,640,360,1.0,0.796306,0.796306,2.2325309338090857
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f004,640,360,1.0,0.790278,0.790278,2.2495600001237257
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f005,640,360,1.0,0.78725,0.78725,2.2582124836808863
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f006,640,360,1.0,0.78425,0.78425,2.266850848298091
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f007,640,360,1.0,0.781222,0.781222,2.2756371143897356
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f008,640,360,1.0,0.775194,0.775194,2.2933327370668217
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f009,640,360,1.0,0.772194,0.772194,2.3022424128881833
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f010,640,360,1.0,0.769167,0.769167,2.311302718106442
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f011,640,360,1.0,0.794166,0.794166,2.23854682494312
+train,Electric_guitar,Электрогитара для начинающих 1⧸6 ACDC Highway to hell [hp5pcKyHP5w],v071_f012,640,360,1.0,0.819167,0.819167,2.170226312556265
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f000,534,267,0.789513,0.949888,0.749948924544,1.6623286113731304
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f001,535,264,0.800991,0.949318,0.760395174138,1.7098805644971156
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f002,533,265,0.817017,0.94951,0.7757658116699999,1.7306644996436096
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f003,537,265,0.823836,0.949509,0.782239696524,1.7582073531271187
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f004,536,268,0.825373,0.938881,0.774927027613,1.7582057790071373
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f005,537,264,0.823836,0.953106,0.785203034616,1.7582066613596163
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f006,535,268,0.826916,0.965709,0.798560223444,1.7093622328644686
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f007,536,266,0.825373,1.0,0.825373,1.6631576240601504
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f008,537,266,0.827542,0.990977,0.820075088534,1.6858507319058664
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f009,535,265,0.834336,0.98566,0.82237162176,1.708920102955629
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f010,534,263,0.839625,0.984068,0.8262480945,1.7323903672859726
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f011,536,265,0.840187,0.967623,0.812984265501,1.756259516244232
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f012,532,267,0.850226,0.951386,0.808893113236,1.7806476718362507
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f013,535,266,0.849159,0.94594,0.80325346446,1.8055003289881046
+val,Electric_guitar,【TAB譜】ドラマツルギー Eve ギター 弾いてみた.f401,v072_f014,535,265,0.816075,0.938226,0.76566278295,1.7560242857365218
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f000,636,266,0.679796,0.94594,0.6430462282399999,1.7182663829160825
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f001,640,264,0.675547,0.993939,0.6714525096330001,1.6476762627985186
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f002,640,265,0.675547,0.990189,0.668919208383,1.6476750760198877
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f003,640,265,0.675547,0.990189,0.668919208383,1.6476750760198877
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f004,640,267,0.675547,0.982772,0.663908676284,1.6476748311292717
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f005,640,266,0.675547,0.986466,0.666404146902,1.6476758860432128
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f006,636,265,0.679796,0.990189,0.673126521444,1.6476757467513776
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f007,640,267,0.675547,0.982772,0.663908676284,1.6476748311292717
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f008,640,265,0.673328,0.990189,0.666721978992,1.6422628826511243
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f009,640,268,0.671094,0.979104,0.6570708197759999,1.6368154325928939
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f010,640,265,0.668875,0.990189,0.6623126673749999,1.6314019105595945
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f011,640,267,0.666641,0.982772,0.655156108852,1.6259528901747016
+train,Electric_guitar,【TAB譜】丸ノ内サディスティック 椎名林檎 ギター 弾いてみた.f401,v073_f012,640,267,0.654609,0.982772,0.643331396148,1.5966065625792156

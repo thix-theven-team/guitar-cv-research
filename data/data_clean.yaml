@@ -1,0 +1,8 @@
+path: /content/clean_dataset_final
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Acoustic_guitar
+  1: Bass_guitar
+  2: Electric_guitar
